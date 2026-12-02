@@ -1,0 +1,10 @@
+
+title: Technical Notes
+description: Personal Technical Knowledge Base
+author: Technical Notes
+
+theme: minima
+
+markdown: kramdown
+
+permalink: /:categories/:title/
